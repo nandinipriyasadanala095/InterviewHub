@@ -151,12 +151,3 @@ interview-assistant/
 - [Font Awesome](https://fontawesome.com/)
 - [Bootstrap Icons](https://icons.getbootstrap.com/)
 
-## 📧 Contact
-
-For any queries or support, please contact:
-- Email: msa23010@iiitl.ac.in
-- GitHub: [@nishantdeswal1810](https://github.com/nishantdeswal1810)
-
-## 🐛 Known Issues
-
-Please report any bugs or issues in the [GitHub Issues](https://github.com/nishantdeswal1810/interviewHub/issues) section.
